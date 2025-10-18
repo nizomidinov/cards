@@ -1,0 +1,35 @@
+h1{
+    text-align: center;
+    font-family: sans-serif;
+    border-bottom: 1px solid #999;
+}
+body{
+    color:#222;
+    text-align: center;
+}
+div{
+    box-shadow: 0 0 50px rgba(0, 0, 0, 0.151);
+    width: 25%;
+    display: inline-block;
+    height: 400px;
+    margin: 8px;
+}
+img{
+    width: 200px;
+    height: 270px;
+    margin-bottom: 10px;
+}
+/* Задать три карточки и завершить стили  */
+a{
+    display: block;
+    margin:auto;
+    border-radius: 20px;
+    color: #252525;
+    text-align: center;
+    line-height:32px;
+    background-color: #cecdcd ;
+    height: 33px;
+    width: 100px;
+    text-decoration: none
+    
+}
